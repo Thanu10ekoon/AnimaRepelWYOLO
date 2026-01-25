@@ -2,7 +2,7 @@
 
 This project uses YOLO and TensorFlow Lite models to detect and classify animals in real-time from a webcam feed. It triggers an alert when dangerous animals are detected.
 
-[![Project Image](https://s3.theicore.org/projects/projects/cf333668-1a84-4827-a883-f85f42202664/images/1766415589432_1000346985.webp.webp)](https://theicore.org/projects/view/cf333668-1a84-4827-a883-f85f42202664)
+<img src = "https://i.ibb.co/1ts8P8Yy/AI-Animal-Repeller-v3-page-0001.jpg" align = center, height = 2000px width = auto>
 
 ## Prerequisites
 
